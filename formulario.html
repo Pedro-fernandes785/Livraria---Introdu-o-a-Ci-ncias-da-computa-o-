@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulário — Livraria Páginas</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Livraria Páginas</a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="autores.html">Autores</a></li>
+          <li><a href="promocoes.html">Promoções</a></li>
+          <li><a href="formulario.html" class="active">Formulário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="form-page">
+      <div class="container">
+        <h1>Pedido de recomendação</h1>
+        <p>
+          Preencha o formulário abaixo e receba uma sugestão de livro de acordo com o seu gosto.
+        </p>
+
+        <form class="book-form" id="book-form">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input 
+              type="text" 
+              id="nome" 
+              name="nome" 
+              placeholder="Digite seu nome" 
+              required 
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="Digite seu e-mail" 
+              required 
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="genero">Gênero favorito</label>
+            <select id="genero" name="genero" required>
+              <option value="">Selecione uma opção</option>
+              <option value="romance">Romance</option>
+              <option value="ficcao">Ficção</option>
+              <option value="tecnico">Técnico</option>
+              <option value="infantil">Infantil</option>
+              <option value="biografia">Biografia</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <p>Você prefere livros:</p>
+
+            <label>
+              <input type="radio" name="tipo_livro" value="fisico" required />
+              Físicos
+            </label>
+
+            <label>
+              <input type="radio" name="tipo_livro" value="digital" />
+              Digitais
+            </label>
+          </div>
+
+          <div class="form-group">
+            <p>Quais temas você gosta?</p>
+
+            <label>
+              <input type="checkbox" name="temas" value="aventura" />
+              Aventura
+            </label>
+
+            <label>
+              <input type="checkbox" name="temas" value="misterio" />
+              Mistério
+            </label>
+
+            <label>
+              <input type="checkbox" name="temas" value="tecnologia" />
+              Tecnologia
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label>
+              <input type="checkbox" id="promocoes" name="promocoes" />
+              Quero receber promoções por e-mail
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Conte o que você procura</label>
+            <textarea 
+              id="mensagem" 
+              name="mensagem" 
+              rows="5" 
+              placeholder="Ex: quero um livro de aventura, mistério ou romance..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar formulário</button>
+        </form>
+
+        <p id="form-msg" class="form-msg"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Livraria Páginas — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

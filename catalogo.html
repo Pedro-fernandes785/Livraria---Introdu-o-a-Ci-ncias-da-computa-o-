@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo — Livraria Páginas</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Livraria Páginas</a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalogo.html" class="active">Catálogo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="autores.html">Autores</a></li>
+          <li><a href="promocoes.html">Promoções</a></li>
+          <li><a href="formulario.html">Formulário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="catalog-header">
+        <h1>Catálogo</h1>
+        <p>Explore nossos livros e use os filtros para encontrar a próxima leitura.</p>
+      </div>
+
+      <div class="filters">
+        <input type="search" id="search" placeholder="Buscar por título ou autor..." />
+        <select id="genre-filter">
+          <option value="todos">Todos os gêneros</option>
+          <option value="ficcao">Ficção</option>
+          <option value="romance">Romance</option>
+          <option value="tecnico">Técnico</option>
+          <option value="infantil">Infantil</option>
+          <option value="biografia">Biografia</option>
+        </select>
+      </div>
+
+      <div class="books-grid">
+        <article class="book-card" data-genre="romance">
+          <img src="img/dom-casmurro.jpg" alt="Capa de Dom Casmurro" />
+          <h3>Dom Casmurro</h3>
+          <p class="author">Machado de Assis</p>
+          <p class="price">R$ 39,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="ficcao">
+          <img src="img/1984.jpg" alt="Capa de 1984" />
+          <h3>1984</h3>
+          <p class="author">George Orwell</p>
+          <p class="price">R$ 49,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="infantil">
+          <img src="img/pequeno-principe.jpg" alt="Capa de O Pequeno Príncipe" />
+          <span class="promo-badge">-30%</span>
+          <h3>O Pequeno Príncipe</h3>
+          <p class="author">Antoine de Saint-Exupéry</p>
+          <p class="old-price">R$ 42,90</p>
+          <p class="promo-price">R$ 29,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="biografia">
+          <img src="img/Sapiens.jpg" alt="Capa de Sapiens" />
+          <h3>Sapiens</h3>
+          <p class="author">Yuval Noah Harari</p>
+          <p class="price">R$ 69,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="manga">
+          <img src="img/naruto.jpg" alt="Naruto" />
+          <h3>Naruto</h3>
+          <p class="author">Masashi Kishimoto</p>
+          <p class="price">R$ 28,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="ficcao">
+          <img src="img/Hobbit.jpg" alt="Capa de O Hobbit" />
+          <h3>O Hobbit</h3>
+          <p class="author">J. R. R. Tolkien</p>
+          <p class="price">R$ 54,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="romance">
+          <img src="img/orgulho-e-preconceito.jpg" alt="Capa de Orgulho e Preconceito" />
+          <h3>Orgulho e Preconceito</h3>
+          <p class="author">Jane Austen</p>
+          <p class="price">R$ 44,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="tecnico">
+          <img src="img/Clean-code.jpg" alt="Capa de Clean Code" />
+          <h3>Clean Code</h3>
+          <p class="author">Robert C. Martin</p>
+          <p class="price">R$ 89,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="tecnico">
+          <img src="img/programador-pragmatico.jpg" alt="Capa de O Programador Pragmático" />
+          <span class="promo-badge">-15%</span>
+          <h3>O Programador Pragmático</h3>
+          <p class="author">David Thomas e Andrew Hunt</p>
+          <p class="old-price">R$ 99,90</p>
+          <p class="promo-price">R$ 84,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="ficcao">
+          <img src="img/fahrenheit.jpg" alt="Capa de Fahrenheit 451" />
+          <h3>Fahrenheit 451</h3>
+          <p class="author">Ray Bradbury</p>
+          <p class="price">R$ 42,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="infantil">
+          <img src="img/reinacoes.jpg" alt="Capa de Reinações de Narizinho" />
+          <h3>Reinações de Narizinho</h3>
+          <p class="author">Monteiro Lobato</p>
+          <p class="price">R$ 34,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="biografia">
+          <img src="img/stevejobs.jpg" alt="Capa de Steve Jobs" />
+          <h3>Steve Jobs</h3>
+          <p class="author">Walter Isaacson</p>
+          <p class="price">R$ 79,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="romance">
+          <img src="img/culpadasestrelas.jpg" alt="Capa de A Culpa é das Estrelas" />
+          <h3>A Culpa é das Estrelas</h3>
+          <p class="author">John Green</p>
+          <p class="price">R$ 36,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <article class="book-card" data-genre="manga">
+          <img src="img/Pokemon.jpg" alt="Pokemon" />
+          <h3>A História de Pokémon</h3>
+          <p class="author">Editora Europa</p>
+          <p class="price">R$ 59,90</p>
+          <button>Adicionar ao carrinho</button>
+        </article>
+
+        <p class="empty-msg" hidden>Nenhum livro encontrado com esses filtros.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Livraria Páginas — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

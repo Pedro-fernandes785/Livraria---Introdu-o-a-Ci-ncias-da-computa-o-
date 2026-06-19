@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja de Livros</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Livraria Páginas</a>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="catalogo.html" >Catálogo</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="autores.html">Autores</a></li>
+          <li><a href="promocoes.html">Promoções</a></li>
+          <li><a href="formulario.html">Formulário</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>Histórias que transformam o seu dia.</h1>
+        <p>Descubra obras selecionadas com carinho, dos clássicos da literatura aos lançamentos mais comentados.</p>
+        <a href="catalogo.html" class="btn btn-primary">Ver catálogo</a>
+      </div>
+    </section>
+
+    <!-- Carrossel -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Destaques da semana</h2>
+        <div class="carousel">
+          <div class="slides">
+            <div class="slide active">
+              <img src="img/dom-casmurro.jpg" alt="Capa de Dom Casmurro" />
+              <div class="slide-info">
+                <h3>Dom Casmurro</h3>
+                <p class="author">Machado de Assis</p>
+                <p class="price">R$ 39,90</p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="img/1984.jpg" alt="Capa de 1984" />
+              <div class="slide-info">
+                <h3>1984</h3>
+                <p class="author">George Orwell</p>
+                <p class="price">R$ 49,90</p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="img/pequeno-principe.jpg" alt="Capa de O Pequeno Príncipe" />
+              <div class="slide-info">
+                <h3>O Pequeno Príncipe</h3>
+                <p class="author">Antoine de Saint-Exupéry</p>
+                <p class="price">R$ 29,90</p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="img/Sapiens.jpg" alt="Capa de Sapiens" />
+              <div class="slide-info">
+                <h3>Sapiens</h3>
+                <p class="author">Yuval Noah Harari</p>
+                <p class="price">R$ 69,90</p>
+              </div>
+            </div>
+            <div class="slide">
+              <img src="img/naruto.jpg" alt="Naruto" />
+             <div class="slide-info">
+              <h3>Naruto</h3>
+              <p class="author">Masashi Kishimoto</p>
+              <p class="price">R$ 28,90</p>
+             </div>
+            </div>
+          </div>
+
+          <button class="carousel-btn prev" aria-label="Slide anterior">&#10094;</button>
+          <button class="carousel-btn next" aria-label="Próximo slide">&#10095;</button>
+
+          <div class="indicators">
+            <button class="indicator active" aria-label="Ir para slide 1"></button>
+            <button class="indicator" aria-label="Ir para slide 2"></button>
+            <button class="indicator" aria-label="Ir para slide 3"></button>
+            <button class="indicator" aria-label="Ir para slide 4"></button>
+            <button class="indicator" aria-label="Ir para slide 5"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="benefits">
+      <div class="container">
+        <h2 class="section-title">Por que escolher a Páginas?</h2>
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon">📚</div>
+            <h3>Curadoria especial</h3>
+            <p>Cada livro do nosso catálogo é escolhido a dedo por nossa equipe de leitores.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">🚚</div>
+            <h3>Frete rápido</h3>
+            <p>Envio em até 24 horas para todo o Brasil, com rastreamento em tempo real.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-icon">💬</div>
+            <h3>Atendimento humano</h3>
+            <p>Fale com pessoas de verdade que conhecem e amam os livros que vendem.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Livraria Páginas</br>Produzido por: Pedro Almeida e Pedro Gustavo.</p>
+    </div>
+  </footer>
+</body>
+</html>
